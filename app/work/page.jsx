@@ -73,6 +73,17 @@ const projects = [
     live: "https://werioliveira.site/project/e306792a-2e85-4409-8774-b2520d2e759c",
     github: "https://github.com/ManoelPatrocinio/",
   },
+  {
+    num: "06",
+    category: "Frontend",
+    title: "Clínica Áurea",
+    description:
+      "Landing page responsiva da Clínica Áurea, com comparador de antes e depois, tour pelos ambientes e simulação de agendamento pelo WhatsApp.",
+    stack: [{ name: "Html5" }, { name: "Css3" }, { name: "JavaScript" }],
+    image: "/assets/work/Banner6.jpg",
+    live: "/assets/work/aurea-completa.webp",
+    github: "https://github.com/ManoelPatrocinio/",
+  },
 ];
 
 const Work = () => {
@@ -121,7 +132,7 @@ const Work = () => {
                         <BsArrowUpRight className="text-white text-3xl group-hover:text-accent" />
                       </TooltipTrigger>
                       <TooltipContent>
-                        <p className="capitalize ">Live Project</p>
+                        <p className="capitalize ">{project.live.endsWith(".webp") ? "Ver prévia" : "Live Project"}</p>
                       </TooltipContent>
                     </Tooltip>
                   </TooltipProvider>
