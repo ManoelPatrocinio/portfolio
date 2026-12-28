@@ -81,7 +81,7 @@ const projects = [
       "Landing page responsiva da Clínica Áurea, com comparador de antes e depois, tour pelos ambientes e simulação de agendamento pelo WhatsApp.",
     stack: [{ name: "Html5" }, { name: "Css3" }, { name: "JavaScript" }],
     image: "/assets/work/Banner6.jpg",
-    live: "/assets/work/aurea-completa.webp",
+    live: "https://clinica-aurea-ilheus.vercel.app/",
     github: "https://github.com/ManoelPatrocinio/",
   },
 ];
@@ -132,7 +132,7 @@ const Work = () => {
                         <BsArrowUpRight className="text-white text-3xl group-hover:text-accent" />
                       </TooltipTrigger>
                       <TooltipContent>
-                        <p className="capitalize ">{project.live.endsWith(".webp") ? "Ver prévia" : "Live Project"}</p>
+                        <p className="capitalize ">Live Project</p>
                       </TooltipContent>
                     </Tooltip>
                   </TooltipProvider>
