@@ -168,6 +168,7 @@ const Work = () => {
                       <Image
                         src={project.image}
                         alt={project.title}
+                        sizes="(min-width: 1200px) 50vw, 100vw"
                         className="object-cover rounded-md"
                         fill
                       />

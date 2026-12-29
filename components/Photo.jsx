@@ -23,6 +23,7 @@ const Photo = () => {
             src="/assets/photo1.png"
             priority
             quality={100}
+            sizes="(min-width: 1200px) 406px, 298px"
             fill
             alt="my self"
             className="object-contain"
